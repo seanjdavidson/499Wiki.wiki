@@ -2,7 +2,7 @@
 
 *Estimated degree of difficulty for each planned user story is indicated in brackets.*
 
-* **Overworld Map[20/100]**
+
 * **Menus/Inventory/Skill Tree [40/100]**
 * **Enemy Sprites & AI [20/100]**
 * **Battle State[30/100]**
@@ -13,4 +13,4 @@
 
 <h2> Completed User Stories </h2>
 
-
+* **Overworld Map[20/100]**
