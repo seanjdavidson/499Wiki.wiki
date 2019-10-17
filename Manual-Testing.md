@@ -1,6 +1,7 @@
 **Manual Feature Testing**
 
-*This is a placeholder page!*
-Manual tests as well as expected vs actual results will go here throughout each iteration!
+Due to the nature of this project, automated testing would be inefficient so we will be manually testing our features and archiving our results here.
 
-As we have only completed the high level planning for our program, there have not been any manual tests yet. 
+The document below contains our various tests, testing steps, and test results for the features we've already begun to examine. There is a legend on the right describing each individual element of the spreadsheet as well.
+
+https://docs.google.com/spreadsheets/d/1XPqPlZy2qdvPJHOqZQ-RK0T2o0eg8fxtEnN4h6Dh6WY/edit#gid=0
