@@ -7,7 +7,7 @@ Project meetings typically take place twice a week after class time, starting ar
 ***
 <h2>Links to the various wiki pages:</h2>
 
-[Developer Logs](Developer Logs.md)
+[[Developer Logs|Developer Logs]]
 
 [Group Meetings](Group Meetings)
 
