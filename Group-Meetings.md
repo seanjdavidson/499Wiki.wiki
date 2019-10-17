@@ -37,3 +37,23 @@
 **Meeting Date: Friday, October 4**
 * Meeting minutes: held from 11:30 am to 1 pm in FPAT student center. 
 * Troubleshooting map overview, planning for implementation of inventory system next week.
+
+**Meeting Date: Monday, October 7**
+* Meeting minutes: held from 11:30 am to 1 pm in FPAT student center. 
+* Implemented early stages of inventory UI, still needs testing.
+
+**Meeting Date: Wednesday, October 9**
+* Meeting minutes: held from 11:30 am to 12:30 pm in FPAT student center. 
+* Fixed transitions between combat and map overview scenes in preparation for work on combat system. 
+
+**Meeting Date: Friday, October 11**
+* Meeting minutes: held from 12 to 12:45 with customer at Marksbury
+* Met with customer to discuss progress and any questions on upcoming feature implementations.
+
+**Meeting Date: Monday, October 14**
+* Meeting minutes: held from 12 to 1:30 pm in FPAT student center
+* Worked on architecture assignment and presentation.
+
+**Meeting Date: Wednesday, October 16**
+* Meeting minutes: held from 12 to 1:30 pm in FPAT student center
+* Worked on architecture assignment and presentation.
