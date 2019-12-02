@@ -19,6 +19,7 @@
 * Contributed 1,500 words to word count through the Project Plan GCCR assignment.
 * Contributed to high level design of overall system structure and implementation plan.
 * Corrected and refined the movement script to limit movement speed and properly apply the skeleton animation and movement.
+* Developer Log found here: https://docs.google.com/document/d/1Hekf1ZawJvWalEEUslJlB5Q_WK7mLhS_5isuAdzqeiY/edit?usp=sharing
 
 **Yacob Alemneh**
 * Contributed 1,500 words to word count through the Project Plan GCCR assignment. 
