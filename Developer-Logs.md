@@ -4,7 +4,8 @@
 *  Initialized and maintained wiki for gitlab project
 *  Contributed to high level design of inventory/combat framework. 
 *  Designed manual tests for various product features. 
-*  Built UI elements for inventory system. 
+*  Implemented Skill Tree systems for both Gwen and Lucas characters.
+*  Implemented tooltip system for Skill Trees. 
 *  Contributed 1,500 in word count towards Project Plan and design GCCR assignment. 
 
 **Xinhao Zhang**
