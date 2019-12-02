@@ -15,6 +15,10 @@
 **Kyle Sprague**
 *  Contributed 1,500 words to word count with the Project Plan and design GCCR assignment. 
 *  Contributed ideas for our project. 
+*  Contributed to Enemy Movement and Movement restrictions.
+*  Contributed to Enemy Spawn Zones. 
+*  Assisted in the creation of the Skill Tree. 
+*  Worked with debugging and assisted in solving errors as they appeared. 
 
 **Ben Tonges**
 * Contributed 1,500 words to word count through the Project Plan GCCR assignment.
