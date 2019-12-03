@@ -11,6 +11,7 @@
 **Xinhao Zhang**
 * Contributed 1,500 words count with the Project Plan and design GCCR assignment.
 * Contributed some ideas.
+* Contributed to the inventory system including inventory controller, slot controller, items creation, loot system, and item database.
 
 **Kyle Sprague**
 *  Contributed 1,500 words to word count with the Project Plan and design GCCR assignment. 
