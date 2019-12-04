@@ -29,4 +29,6 @@
 
 **Yacob Alemneh**
 * Contributed 1,500 words to word count through the Project Plan GCCR assignment. 
-* Contributed ideas for project. 
+* Contributed some ideas. 
+* Contributed to to Enemy Movement and interaction with player. 
+* Implemented a place holder for a character including limited interaction. 
