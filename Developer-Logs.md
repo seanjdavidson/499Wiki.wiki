@@ -15,6 +15,8 @@
 
 **Kyle Sprague**
 *  Contributed 1,500 words to word count with the Project Plan and design GCCR assignment. 
+*  Contributed 500 words to word count with the Coding Assignment. 
+*  575 words to word count with the Ethics Essay. 
 *  Contributed ideas for our project. 
 *  Contributed to Enemy Movement and Movement restrictions.
 *  Contributed to Enemy Spawn Zones. 
