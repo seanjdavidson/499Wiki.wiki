@@ -25,7 +25,9 @@
 *  Contributed to Enemy Spawn Zones. 
 *  Assisted in the creation of the Skill Tree. 
 *  Worked with debugging and assisted in solving errors as they appeared. 
-*  Total word count: 3575 words
+*  Personal Logs: https://docs.google.com/document/d/1GsVsAuCmp32a34VfcaDDGZkxlsUpVgAsMJ6UMTc9bP4/edit?usp=sharing
+   1200 words to word count. 
+*  Total word count: 4775 words
 
 **Ben Tonges**
 * Contributed 1,500 words to word count through the Project Plan GCCR assignment.
